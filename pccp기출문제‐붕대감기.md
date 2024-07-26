@@ -1,3 +1,6 @@
+
+
+```
 function solution(bandage, health, attacks) {
     let answer = 0;
     let stime = 0;
@@ -39,3 +42,4 @@ function solution(bandage, health, attacks) {
 
     return nhealth;
 }
+```
